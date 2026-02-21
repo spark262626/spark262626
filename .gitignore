@@ -1,0 +1,35 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Adobe temporary & cache files
+*.psd~
+*.ai~
+*.tmp
+*.bak
+*.swatches
+*.log
+
+# Figma exports (optional)
+*.fig
+
+# Canva exports (optional)
+*.canva
+
+# Video / heavy render cache
+*.mp4
+*.mov
+
+# AI tool temp files
+*.json~
+*.prompt~
+*.cache
+
+# Node / Web (if UI projects later)
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
